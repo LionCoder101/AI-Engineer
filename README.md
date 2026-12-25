@@ -36,7 +36,6 @@ This project is good for an analyst who wants to practice moving to an engineer 
 Open a terminal in the repo folder and run:
 
 ```powershell
-cd C:\Users\LionHacker101\Documents\Programming\Chatgpt_codex
 npm install
 ```
 
